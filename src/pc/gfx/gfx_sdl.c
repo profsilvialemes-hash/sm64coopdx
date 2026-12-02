@@ -1,5 +1,7 @@
 #ifdef _WIN32
 #include <windows.h>
+__declspec(dllimport) int __stdcall SetProcessDPIAware(void);
+
 #endif
 
 #ifdef __MINGW32__
