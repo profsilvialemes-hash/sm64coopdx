@@ -1,3 +1,7 @@
+#ifdef _WIN32
+#include <windows.h>
+#endif
+
 #ifdef __MINGW32__
 #define FOR_WINDOWS 1
 #else
